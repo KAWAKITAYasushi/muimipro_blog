@@ -1,0 +1,14 @@
+5a6
+> use App\Blog;
+9a11,21
+>     public function index() {
+>         echo 'データ一覧画面';
+>     }
+>     //
+>     public function create() {
+>         echo 'データ追加画面';
+>     }
+>     //
+>     public function store() {
+>         //echo 'データ一覧画面';
+>     }
